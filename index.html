@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProFood - ИИ-Нутрициолог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔬 ProFood Dashboard</h1>
+            <p class="subtitle">Биохимический трекер здоровья</p>
+        </header>
+
+        <div class="profile-card">
+            <h2>👤 Ваш профиль</h2>
+            <div id="profile-info">
+                <p>Загрузка данных...</p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>📊 Прогресс за сутки</h3>
+                <div id="daily-stats">
+                    <div class="progress-bar">
+                        <div class="progress-label">🔥 Калории</div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="calories-progress" style="width: 0%"></div>
+                        </div>
+                        <div class="progress-value" id="calories-value">0 / 2000 ккал (0%)</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-label">🥩 Белки</div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="protein-progress" style="width: 0%"></div>
+                        </div>
+                        <div class="progress-value" id="protein-value">0 / 50 г (0%)</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-label">🧈 Жиры</div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="fats-progress" style="width: 0%"></div>
+                        </div>
+                        <div class="progress-value" id="fats-value">0 / 70 г (0%)</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-label">🍞 Углеводы</div>
+                        <div class="progress-track">
+                            <div class="progress-fill" id="carbs-progress" style="width: 0%"></div>
+                        </div>
+                        <div class="progress-value" id="carbs-value">0 / 300 г (0%)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <h3>📅 Прогресс за месяц</h3>
+                <div id="monthly-stats">
+                    <div class="monthly-summary">
+                        <div class="summary-item">
+                            <span class="summary-label">🔥 Калории</span>
+                            <span class="summary-value" id="monthly-calories">0 ккал</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">🥩 Белки</span>
+                            <span class="summary-value" id="monthly-protein">0 г</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">🧈 Жиры</span>
+                            <span class="summary-value" id="monthly-fats">0 г</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">🍞 Углеводы</span>
+                            <span class="summary-value" id="monthly-carbs">0 г</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="vitamins-card">
+            <h3>💊 Витамины и минералы (за сутки)</h3>
+            <div id="vitamins-grid" class="vitamins-grid">
+                <div class="vitamin-item">
+                    <span class="vitamin-icon">🧠</span>
+                    <span class="vitamin-name">Магний</span>
+                    <span class="vitamin-value" id="magnesium-value">0 мг</span>
+                </div>
+                <div class="vitamin-item">
+                    <span class="vitamin-icon">💪</span>
+                    <span class="vitamin-name">Калий</span>
+                    <span class="vitamin-value" id="potassium-value">0 мг</span>
+                </div>
+                <div class="vitamin-item">
+                    <span class="vitamin-icon">🦴</span>
+                    <span class="vitamin-name">Кальций</span>
+                    <span class="vitamin-value" id="calcium-value">0 мг</span>
+                </div>
+                <div class="vitamin-item">
+                    <span class="vitamin-icon">🩸</span>
+                    <span class="vitamin-name">Железо</span>
+                    <span class="vitamin-value" id="iron-value">0 мг</span>
+                </div>
+                <div class="vitamin-item">
+                    <span class="vitamin-icon">🍊</span>
+                    <span class="vitamin-name">Витамин C</span>
+                    <span class="vitamin-value" id="vitamin_c-value">0 мг</span>
+                </div>
+                <div class="vitamin-item">
+                    <span class="vitamin-icon">☀️</span>
+                    <span class="vitamin-name">Витамин D</span>
+                    <span class="vitamin-value" id="vitamin_d-value">0 мкг</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>🤖 Powered by OpenAI GPT-4o Vision API</p>
+            <p class="footer-note">Данные обновляются в реальном времени из Telegram-бота</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
